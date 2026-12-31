@@ -27,7 +27,7 @@ Communication: Connection established
 
 ![Archi][def]
 
-[def]: Diagrams/mainarchi.png
+[def]: Diagrams/Phase1.png
 
 
 ---
