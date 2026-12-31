@@ -1,0 +1,25 @@
+# Build output
+.pio/
+build/
+.vscode/ipch/
+
+# Compiled files
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+
+# Debug files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings (optional)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
