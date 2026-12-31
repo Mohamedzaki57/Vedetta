@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Vedetta
 
@@ -52,3 +53,7 @@ our first implementation class
 #### 2. FileLogSinkImpl
 its responsibility is to Write the message into a file
 
+=======
+# Vedetta
+Telemeter &amp; Logging System
+>>>>>>> f78ea9bcbe3c23445efc4efe38c1d6c50727a772
